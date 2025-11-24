@@ -150,8 +150,7 @@ export default function Home() {
             </motion.div>
 
             <h1 className="font-serif font-bold text-fluid-5xl lg:text-7xl text-cb_black mb-6 leading-tight">
-              Cornel Bouwer
-              <span className="block gradient-text-vibrant mt-2">Inc.</span>
+              <span className="gradient-text-vibrant">Cornel Bouwer Inc.</span>
             </h1>
 
             <p className="text-fluid-lg text-gray-700 mb-12 max-w-2xl mx-auto leading-relaxed">
