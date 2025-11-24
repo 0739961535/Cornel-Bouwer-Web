@@ -138,24 +138,24 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="font-bold text-lg text-cb_black mb-2">Follow Us</h3>
-                    <div className="flex space-x-3">
+                    <div className="flex space-x-4">
                       <a
                         href="https://www.instagram.com/cornelbouwer_inc"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="w-10 h-10 bg-cb_primary/10 rounded-lg flex items-center justify-center hover:bg-cb_accent transition-colors duration-200 group"
-                        aria-label="Follow us on Instagram"
+                        className="flex items-center space-x-2 text-gray-700 hover:text-cb_primary transition-colors duration-200"
                       >
-                        <Instagram size={20} className="text-cb_primary group-hover:text-white" />
+                        <Instagram size={20} />
+                        <span>Instagram</span>
                       </a>
                       <a
                         href="https://www.facebook.com/cornelbouwerconveyancing/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="w-10 h-10 bg-cb_primary/10 rounded-lg flex items-center justify-center hover:bg-cb_accent transition-colors duration-200 group"
-                        aria-label="Follow us on Facebook"
+                        className="flex items-center space-x-2 text-gray-700 hover:text-cb_primary transition-colors duration-200"
                       >
-                        <Facebook size={20} className="text-cb_primary group-hover:text-white" />
+                        <Facebook size={20} />
+                        <span>Facebook</span>
                       </a>
                     </div>
                   </div>
