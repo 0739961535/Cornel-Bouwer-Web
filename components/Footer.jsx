@@ -100,13 +100,13 @@ export default function Footer() {
             <p className="text-cb_white/80 text-sm">
               &copy; {currentYear} Cornel Bouwer Inc. All rights reserved.
             </p>
-            <p className="text-cb_white/70 text-sm flex items-center">
+            <p className="text-white/90 text-sm flex items-center">
               Built by{' '}
               <a
-                href="https://verdancesystems.ai"
+                href="https://verdancesystemsai.com"
                 target="_blank"
                 rel="noopener noreferrer"
-                className="ml-1 font-semibold text-cb_accent hover:text-white transition-colors"
+                className="ml-1 font-semibold text-white hover:text-cb_accent transition-colors"
               >
                 Verdance Systems AI
               </a>
