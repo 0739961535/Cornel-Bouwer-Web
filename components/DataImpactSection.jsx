@@ -14,7 +14,7 @@ export default function DataImpactSection() {
 
     const duration = 2000
     const steps = 60
-    const transferTarget = 500
+    const transferTarget = 1000
     const officesTarget = 8
     const provincesTarget = 6
     const yearsTarget = 30
