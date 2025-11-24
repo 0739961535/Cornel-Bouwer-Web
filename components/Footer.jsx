@@ -1,7 +1,7 @@
 'use client'
 
 import Link from 'next/link'
-import { Mail, Phone, MapPin } from 'lucide-react'
+import { Mail, Phone, MapPin, Instagram, Facebook } from 'lucide-react'
 
 export default function Footer() {
   const currentYear = new Date().getFullYear()
@@ -22,6 +22,27 @@ export default function Footer() {
               Expert conveyancing and legal services in Paarl and Silver Lakes, South Africa.
               Professional, efficient, and trustworthy.
             </p>
+            {/* Social Media Links */}
+            <div className="flex space-x-4">
+              <a
+                href="https://www.instagram.com/cornelbouwer_inc"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-cb_accent transition-colors duration-200"
+                aria-label="Follow us on Instagram"
+              >
+                <Instagram size={20} className="text-white" />
+              </a>
+              <a
+                href="https://www.facebook.com/cornelbouwerconveyancing/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="w-10 h-10 bg-white/10 rounded-lg flex items-center justify-center hover:bg-cb_accent transition-colors duration-200"
+                aria-label="Follow us on Facebook"
+              >
+                <Facebook size={20} className="text-white" />
+              </a>
+            </div>
           </div>
 
           {/* Quick Links */}
