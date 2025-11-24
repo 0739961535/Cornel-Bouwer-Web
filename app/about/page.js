@@ -217,7 +217,7 @@ export default function About() {
                   Attorney & Conveyancer
                 </p>
                 <p className="text-gray-600 leading-relaxed">
-                  Maryke brings fresh expertise and meticulous attention to every transaction, ensuring seamless communication and keeping clients informed at every stage of their property journey.
+                  A qualified attorney and conveyancer with a sharp eye for detail, Maryke handles complex property transactions with precision and ensures every transfer is executed flawlessly.
                 </p>
               </div>
             </motion.div>

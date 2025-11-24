@@ -150,14 +150,12 @@ export default function Home() {
             </motion.div>
 
             <h1 className="font-serif font-bold text-fluid-5xl lg:text-7xl text-cb_black mb-6 leading-tight">
-              Your Property Transaction
-              <span className="block gradient-text-vibrant mt-2">Deserves More</span>
+              Cornel Bouwer
+              <span className="block gradient-text-vibrant mt-2">Inc.</span>
             </h1>
 
             <p className="text-fluid-lg text-gray-700 mb-12 max-w-2xl mx-auto leading-relaxed">
-              Specialist conveyancing and property law firm serving clients across South Africa for nearly three decades with{' '}
-              <span className="font-semibold text-cb_primary">personalized attention</span> and{' '}
-              <span className="font-semibold text-cb_primary">transparent communication</span>
+              Attorneys & Conveyancers specializing in property transfers in South Africa
             </p>
 
             <motion.div
@@ -459,7 +457,7 @@ export default function Home() {
                   Attorney & Conveyancer
                 </p>
                 <p className="text-gray-600 leading-relaxed">
-                  Maryke brings fresh expertise and meticulous attention to every transaction, ensuring seamless communication and keeping clients informed at every stage of their property journey.
+                  A qualified attorney and conveyancer with a sharp eye for detail, Maryke handles complex property transactions with precision and ensures every transfer is executed flawlessly.
                 </p>
               </div>
             </motion.div>
