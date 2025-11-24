@@ -8,17 +8,7 @@
     {
       "id": 2,
       "question": "How does the property transfer process work?",
-      "answer": "The property transfer process typically takes 2-3 months and involves several steps: initial consultation, FICA compliance, documentation preparation, bond registration (if applicable), submission to the Deeds Office, and final registration. At Cornel Bouwer Inc., we provide frequent progress reports so you're always informed about the status of your transaction.",
-      "links": [
-        {
-          "text": "Property transfer process explained",
-          "url": "https://www.pmattorneys.co.za/the-property-transfer-process-in-south-africa-explained/"
-        },
-        {
-          "text": "How property transfer works in SA",
-          "url": "https://www.adams.africa/south-africa/how-does-property-transfer-process-work-sa/"
-        }
-      ]
+      "answer": "The property transfer process typically takes 2-3 months and involves several steps: initial consultation, FICA compliance, documentation preparation, bond registration (if applicable), submission to the Deeds Office, and final registration. At Cornel Bouwer Inc., we provide frequent progress reports so you're always informed about the status of your transaction."
     },
     {
       "id": 3,
@@ -28,20 +18,12 @@
     {
       "id": 4,
       "question": "Who pays what in a property transaction?",
-      "answer": "Generally, the purchaser pays transfer duty, conveyancing fees, deeds office fees, and bond registration costs. The seller typically pays agent commission and certain clearance certificates. We provide detailed cost estimates upfront so there are no surprises.",
-      "link": {
-        "text": "Understanding who pays what",
-        "url": "https://www.pldinc.co.za/who-pays-what.php"
-      }
+      "answer": "Generally, the purchaser pays transfer duty, conveyancing fees, deeds office fees, and bond registration costs. The seller typically pays agent commission and certain clearance certificates. We provide detailed cost estimates upfront so there are no surprises. Contact us for a personalized breakdown of costs for your specific transaction."
     },
     {
       "id": 5,
       "question": "How much will the transfer cost?",
-      "answer": "Transfer costs vary depending on the purchase price and whether a bond is required. Use our recommended calculator to get an estimate of your transfer and bond costs, or contact us directly for a personalized quote.",
-      "link": {
-        "text": "Bond and transfer cost calculator",
-        "url": "https://costcalculator.korbitec.com/f931fe77-3b59-4c76-abc7-79d536d1bea8"
-      }
+      "answer": "Transfer costs vary depending on the purchase price and whether a bond is required. Contact us directly for a personalized quote tailored to your specific property transaction. We provide transparent, upfront cost estimates with no hidden fees."
     },
     {
       "id": 6,

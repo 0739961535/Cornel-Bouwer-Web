@@ -205,7 +205,7 @@ export default function About() {
               <div className="aspect-[4/5] overflow-hidden bg-gradient-to-br from-section-teal to-cb_accent/20">
                 <img
                   src="/maryke-professional.jpg"
-                  alt="Maryke - Conveyancing Assistant"
+                  alt="Maryke - Attorney & Conveyancer"
                   className="w-full h-full object-cover"
                 />
               </div>
@@ -214,10 +214,10 @@ export default function About() {
                   Maryke
                 </h3>
                 <p className="text-sm font-semibold text-cb_accent mb-3">
-                  Conveyancing Assistant & Client Liaison
+                  Attorney & Conveyancer
                 </p>
                 <p className="text-gray-600 leading-relaxed">
-                  Maryke ensures transparent communication and provides frequent progress reports, keeping clients informed at every stage of their property transaction.
+                  Maryke brings fresh expertise and meticulous attention to every transaction, ensuring seamless communication and keeping clients informed at every stage of their property journey.
                 </p>
               </div>
             </motion.div>
