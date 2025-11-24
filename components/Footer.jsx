@@ -31,7 +31,6 @@ export default function Footer() {
               {[
                 { href: '/services', label: 'Our Services' },
                 { href: '/process', label: 'Transfer Process' },
-                { href: '/fica', label: 'FICA Information' },
                 { href: '/faq', label: 'FAQs' },
                 { href: '/contact', label: 'Contact Us' },
               ].map((link) => (

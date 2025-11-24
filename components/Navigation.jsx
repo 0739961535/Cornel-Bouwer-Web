@@ -12,7 +12,6 @@ const navLinks = [
   { href: '/services', label: 'Services' },
   { href: '/process', label: 'Process' },
   { href: '/testimonials', label: 'Testimonials' },
-  { href: '/fica', label: 'FICA' },
   { href: '/faq', label: 'FAQ' },
   { href: '/contact', label: 'Contact' },
 ]

@@ -54,9 +54,7 @@
     {
       "id": 6,
       "question": "What is FICA and why is it required?",
-      "answer": "FICA (Financial Intelligence Centre Act) is South African legislation requiring verification of client identity to prevent money laundering, fraud, and terrorism financing. All legal practitioners must comply with FICA requirements before commencing any transaction.",
-      "internal": true,
-      "linkTo": "/fica"
+      "answer": "FICA (Financial Intelligence Centre Act) is South African legislation requiring verification of client identity to prevent money laundering, fraud, and terrorism financing. All legal practitioners must comply with FICA requirements before commencing any transaction."
     },
     {
       "id": 7,

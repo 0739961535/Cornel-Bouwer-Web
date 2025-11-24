@@ -36,14 +36,6 @@
     <priority>0.7</priority>
   </url>
 
-  <!-- FICA Page -->
-  <url>
-    <loc>https://cornelboowerinc.com/fica</loc>
-    <lastmod>2025-01-19</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
   <!-- FAQ Page -->
   <url>
     <loc>https://cornelboowerinc.com/faq</loc>
