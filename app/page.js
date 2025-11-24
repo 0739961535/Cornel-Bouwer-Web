@@ -77,19 +77,19 @@ const featuredTestimonials = [
 const topFAQs = [
   {
     question: "How long does a property transfer take?",
-    answer: "A typical property transfer takes between 2-3 months from the date of sale, depending on factors such as bond approval times, obtaining necessary clearance certificates, and Deeds Office workload. We provide frequent progress reports so you're always informed."
+    answer: "A typical property transfer takes 6 to 12 weeks from the date of sale, depending on factors such as bond approval times, obtaining necessary clearance certificates, and Deeds Office workload. We provide frequent progress reports so you're always informed."
   },
   {
-    question: "What areas do you serve?",
-    answer: "We proudly serve clients across Gauteng (North and South), Cape (North, West and East), Limpopo, KwaZulu-Natal, Mpumalanga, and Free State. Our extensive geographic reach enables us to handle property transactions efficiently across multiple jurisdictions."
+    question: "Who decides on the conveyancer?",
+    answer: "The seller has the right to choose the conveyancing attorney. However, the parties can agree otherwise."
   },
   {
-    question: "Do you offer free consultations?",
-    answer: "Yes! We offer a no-cost advisory service to prospective buyers or sellers to review offers before acceptance to ensure our clients are protected and informed."
+    question: "Who pays what in a property transaction?",
+    answer: "The purchaser pays transfer costs like transfer fees, deeds office fees, and bond registration costs. The seller typically pays agent commission and certain clearance certificates as well as bond cancellation costs (if applicable)."
   },
   {
-    question: "What types of transfers do you handle?",
-    answer: "We handle full title and sectional title transfers, farm transfers, embassy transfers with DIRCO compliance, estate transfers with Master of the High Court approval, and registration of Child Bonds."
+    question: "How much will the transfer cost?",
+    answer: "Transfer costs vary depending on the purchase price and are guided by the Legal Practice Council. Contact us for a detailed cost estimate tailored to your specific transaction."
   },
 ]
 
