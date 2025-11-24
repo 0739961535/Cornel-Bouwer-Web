@@ -11,15 +11,15 @@ export default function Contact() {
   const locations = [
     {
       name: 'Silver Lakes Office',
-      address: '7 Locke Street, Silver Lakes Golf Estate, Pretoria',
-      mapUrl: 'https://www.google.com/maps?q=7+Locke+Street,+Silver+Lakes+Golf+Estate,+Pretoria,+South+Africa&output=embed',
-      link: 'https://www.google.com/maps/search/?api=1&query=7+Locke+Street+Silver+Lakes+Golf+Estate+Pretoria+South+Africa'
+      address: '7 Locke Street, Silver Lakes Estate, Pretoria, Gauteng, 0081',
+      mapUrl: 'https://www.google.com/maps?q=7+Locke+Street,+Silver+Lakes+Estate,+Pretoria,+South+Africa&output=embed',
+      link: 'https://www.google.com/maps/search/?api=1&query=7+Locke+Street+Silver+Lakes+Estate+Pretoria+South+Africa'
     },
     {
       name: 'Paarl Office',
-      address: '265 Main Road, Paarl',
-      mapUrl: 'https://www.google.com/maps?q=265+Main+Road,+Paarl,+South+Africa&output=embed',
-      link: 'https://www.google.com/maps/search/?api=1&query=265+Main+Road+Paarl+South+Africa'
+      address: '265 Main Street, Paarl, Western Cape, 7646',
+      mapUrl: 'https://www.google.com/maps?q=265+Main+Street,+Paarl,+South+Africa&output=embed',
+      link: 'https://www.google.com/maps/search/?api=1&query=265+Main+Street+Paarl+South+Africa'
     }
   ]
 
@@ -91,8 +91,8 @@ export default function Contact() {
                   </div>
                   <div>
                     <h3 className="font-bold text-lg text-cb_black mb-2">Our Offices</h3>
-                    <p className="text-gray-700 mb-2">7 Locke Street, Silver Lakes Golf Estate, Pretoria</p>
-                    <p className="text-gray-700">265 Main Road, Paarl</p>
+                    <p className="text-gray-700 mb-2">7 Locke Street, Silver Lakes Estate, Pretoria, 0081</p>
+                    <p className="text-gray-700">265 Main Street, Paarl, 7646</p>
                   </div>
                 </div>
 

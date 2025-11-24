@@ -6,24 +6,24 @@ import { Award, Users, Heart, Scale } from 'lucide-react'
 export default function About() {
   const values = [
     {
-      icon: Heart,
-      title: 'Client-Centered',
-      description: 'We prioritize your needs and provide personalized attention to every client'
+      icon: Award,
+      title: 'Specialised Expertise',
+      description: 'Nearly 30 years of focused experience in property conveyancing with refined processes that deliver exceptional results'
     },
     {
-      icon: Award,
-      title: 'Excellence',
-      description: 'We maintain the highest standards of professionalism and quality in all our work'
+      icon: Heart,
+      title: 'Individual Attention',
+      description: 'We\'re not a high-volume factory. Every client receives personalized service and direct access to our experienced team'
     },
     {
       icon: Users,
-      title: 'Experience',
-      description: 'Decades of combined experience in property law and conveyancing'
+      title: 'Transparent Communication',
+      description: 'Regular progress updates keep you informed at every stage. No surprises, no confusion – just clear, honest communication'
     },
     {
       icon: Scale,
-      title: 'Integrity',
-      description: 'We uphold the highest ethical standards and transparency in all our dealings'
+      title: 'Attention to Detail',
+      description: 'Our meticulous approach ensures compliance, accuracy, and smooth registrations at the Deeds Office'
     }
   ]
 
@@ -65,13 +65,13 @@ export default function About() {
                 About Cornel Bouwer Inc.
               </h1>
               <p className="text-fluid-lg text-gray-700 leading-relaxed mb-6">
-                With decades of experience in conveyancing and property law, Cornel Bouwer Inc. has established itself as a trusted name in legal services throughout South Africa.
+                Cornel Bouwer Inc. is a specialist conveyancing and property law firm that has been serving clients across South Africa for nearly three decades. Our commitment to excellence goes beyond just handling the legal aspects of property conveyancing.
               </p>
               <p className="text-fluid-lg text-gray-700 leading-relaxed mb-6">
-                Based in both Paarl and Silver Lakes, Pretoria, we specialize in property transfers, providing comprehensive legal services to individuals, families, and businesses across the Western Cape and Gauteng regions.
+                We provide frequent progress reports, so you're always in the know about the status of your transaction. We believe that transparency is key to building trust and ensuring your peace of mind. We take pride in our attention to detail and our ability to navigate the complexities of property law with ease.
               </p>
               <p className="text-fluid-lg text-gray-700 leading-relaxed">
-                Our commitment to excellence, attention to detail, and personalized service has earned us the trust and loyalty of hundreds of satisfied clients over the years.
+                When you choose Cornel Bouwer Inc, you're choosing a team of dedicated professionals who are passionate about making property transactions as smooth and stress-free as possible. Trusted by our many long-standing clients since 1995.
               </p>
             </motion.div>
 
@@ -189,7 +189,7 @@ export default function About() {
                   Attorney & Conveyancer
                 </p>
                 <p className="text-gray-600 leading-relaxed">
-                  With over 30 years of experience in property law and conveyancing, Cornel leads our practice with dedication and expertise.
+                  With nearly three decades of experience in property law and conveyancing, Cornel leads our specialist firm with dedication to excellence and personalized attention to every client.
                 </p>
               </div>
             </motion.div>
@@ -217,7 +217,7 @@ export default function About() {
                   Conveyancing Assistant & Client Liaison
                 </p>
                 <p className="text-gray-600 leading-relaxed">
-                  Maryke provides essential support in our conveyancing process and serves as a dedicated point of contact for our clients.
+                  Maryke ensures transparent communication and provides frequent progress reports, keeping clients informed at every stage of their property transaction.
                 </p>
               </div>
             </motion.div>

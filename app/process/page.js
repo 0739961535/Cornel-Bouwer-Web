@@ -7,25 +7,25 @@ const steps = [
   {
     number: '01',
     title: 'Initial Consultation',
-    description: 'Contact us to discuss your property transfer needs. We gather essential information and provide a comprehensive overview of the process, timeline, and costs involved.',
+    description: 'Contact us to discuss your property transfer needs. We provide personalized attention from day one, with a comprehensive overview of timelines, costs, and what to expect. Our no-cost advisory service ensures you\'re protected and informed.',
     image: '/transferdeed1.webp',
   },
   {
     number: '02',
     title: 'Documentation & FICA',
-    description: 'We collect and prepare all necessary documentation, ensuring FICA compliance and accuracy in all legal paperwork. Our team guides you through every requirement.',
+    description: 'We collect and prepare all necessary documentation, ensuring FICA compliance and accuracy in all legal paperwork. Our meticulous approach means attention to every detail, with clear guidance through each requirement.',
     image: '/transfersign.webp',
   },
   {
     number: '03',
     title: 'Registration Process',
-    description: 'Documents are submitted to the Deeds Office for registration. We manage all correspondence with banks, the Deeds Office, and other parties, keeping you informed throughout.',
+    description: 'Documents are submitted to the Deeds Office for registration. We provide frequent progress reports so you\'re always in the know. No surprises, no confusion – just transparent communication at every stage.',
     image: '/transfertitle.webp',
   },
   {
     number: '04',
     title: 'Final Transfer',
-    description: 'Once registration is complete, we facilitate the final transfer. All documentation is finalized and you receive your title deed.',
+    description: 'Once registration is complete at the Deeds Office, we facilitate the final transfer. All documentation is finalized and you receive your title deed. Nearly 30 years of experience ensures smooth registrations.',
     image: '/transferdone.webp',
   },
 ]
@@ -69,7 +69,7 @@ export default function Process() {
               Our Process
             </h1>
             <p className="text-fluid-lg text-gray-700 leading-relaxed">
-              A step-by-step guide to how we handle your property transfer with professionalism and care
+              Your property transaction deserves more than a transaction number. We keep you informed at every stage with transparent communication and frequent progress reports.
             </p>
           </motion.div>
         </div>
@@ -141,7 +141,7 @@ export default function Process() {
               Ready to Start Your Property Transfer?
             </h2>
             <p className="text-fluid-lg text-white/90 mb-8">
-              Let us guide you through the process with expertise and care
+              Experience personalized attention and transparent communication from a team with nearly 30 years of expertise
             </p>
             <Link href="/contact" className="inline-flex items-center bg-white text-cb_primary px-10 py-4 rounded-xl font-semibold transition-all duration-300 hover:shadow-glow-lg hover:-translate-y-0.5">
               Contact Us Today

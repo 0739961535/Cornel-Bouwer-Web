@@ -7,50 +7,68 @@ import { Home as HomeIcon, Scale, FileText, Shield, Check } from 'lucide-react'
 const services = [
   {
     icon: HomeIcon,
-    title: 'Property Transfers',
-    description: 'Complete conveyancing services for all types of property transactions',
+    title: 'Property Transfers & Conveyancing',
+    description: 'Comprehensive conveyancing services for all property transactions',
     features: [
-      'Residential property transfers',
-      'Commercial property transfers',
-      'Sectional title transfers',
-      'Farm and agricultural property transfers',
-      'Bond registrations and cancellations',
+      'Drafting of sale agreements for immovable property',
+      'Full title and sectional title transfers, including farm transfers',
+      'Notarial transfers of exclusive use areas',
+      'Embassy transfers in cooperation with DIRCO',
+      'Art 35(A) Income Tax Act compliance for non-resident sellers',
+      'Estate transfers with Master of the High Court approval',
+      'Registration of Child Bonds with Master approval',
     ],
   },
   {
     icon: Scale,
-    title: 'Legal Consulting',
-    description: 'Expert legal advice and representation for various matters',
+    title: 'Bond Registrations & Cancellations',
+    description: 'Complete bond services for property financing',
     features: [
-      'Contract review and drafting',
-      'Legal opinions and advice',
-      'Dispute resolution',
-      'Property law matters',
-      'General legal consulting',
+      'Registration of private mortgage bonds',
+      'Cancellation of mortgage bonds',
+      'Bond substitution and replacement services',
     ],
   },
   {
     icon: FileText,
-    title: 'Documentation Services',
-    description: 'Comprehensive legal documentation and compliance',
+    title: 'Title Deed Services',
+    description: 'Expert handling of all title deed matters',
     features: [
-      'FICA documentation and compliance',
-      'Contract preparation',
-      'Legal document verification',
-      'Clearance certificates',
-      'Rates and taxes clearances',
+      'Lost title deed applications including newspaper publication',
+      'Application for copies of title deeds, interdicts, servitudes and caveats',
+      'Rectification of errors on existing title deeds',
+      'Removal or replacement of title conditions with necessary approvals',
     ],
   },
   {
     icon: Shield,
-    title: 'Estate Planning',
-    description: 'Professional estate and succession planning services',
+    title: 'Sectional Title & Development Work',
+    description: 'Specialized services for developments and sectional titles',
     features: [
-      'Wills and testaments',
-      'Trust administration',
-      'Estate liquidation',
-      'Inheritance matters',
-      'Executor services',
+      'Extension of sectional title units including SPLUMA applications',
+      'Opening of sectional title schemes for new developments',
+      'Transfers for new developments',
+      'Consolidation and subdivision of properties',
+    ],
+  },
+  {
+    icon: FileText,
+    title: 'Notarial Work',
+    description: 'Professional notarial services and certifications',
+    features: [
+      'Antenuptial contracts',
+      'Registration of trusts',
+      'Notarial agreements and certifications',
+    ],
+  },
+  {
+    icon: Scale,
+    title: 'Advisory Services',
+    description: 'Free consultation to protect and inform our clients',
+    features: [
+      'No-cost advisory service for prospective buyers or sellers',
+      'Review of offers before acceptance',
+      'Ensuring clients are protected and informed',
     ],
   },
 ]
@@ -91,11 +109,10 @@ export default function Services() {
             className="max-w-3xl mx-auto text-center"
           >
             <h1 className="font-serif font-bold text-fluid-5xl text-cb_black mb-4">
-              Our Services
+              Our Comprehensive Services
             </h1>
             <p className="text-fluid-lg text-gray-700 leading-relaxed">
-              Professional legal services tailored to meet your specific needs with expertise,
-              efficiency, and personalized attention
+              From simple transfers to complex estate transactions and embassy deals, we handle the full spectrum of property conveyancing needs with precision and expertise
             </p>
           </motion.div>
         </div>

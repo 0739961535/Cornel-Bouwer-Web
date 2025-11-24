@@ -2,17 +2,13 @@
   "faqs": [
     {
       "id": 1,
-      "question": "What does conveyancing law in South Africa entail?",
-      "answer": "Conveyancing is the legal process of transferring property ownership from one person to another. In South Africa, only a qualified conveyancing attorney can register a property transfer at the Deeds Office.",
-      "link": {
-        "text": "Learn more about conveyancing",
-        "url": "https://www.pmattorneys.co.za/conveyancing/"
-      }
+      "question": "What services does Cornel Bouwer Inc. specialize in?",
+      "answer": "We are a specialist conveyancing and property law firm with nearly 30 years of experience. Our services include property transfers (full title, sectional title, and farm transfers), bond registrations and cancellations, title deed services, sectional title and development work, notarial services, and free advisory consultations for buyers and sellers."
     },
     {
       "id": 2,
       "question": "How does the property transfer process work?",
-      "answer": "The property transfer process typically takes 2-3 months and involves several steps: initial consultation, FICA compliance, documentation preparation, bond registration (if applicable), submission to the Deeds Office, and final registration.",
+      "answer": "The property transfer process typically takes 2-3 months and involves several steps: initial consultation, FICA compliance, documentation preparation, bond registration (if applicable), submission to the Deeds Office, and final registration. At Cornel Bouwer Inc., we provide frequent progress reports so you're always informed about the status of your transaction.",
       "links": [
         {
           "text": "Property transfer process explained",
@@ -26,17 +22,13 @@
     },
     {
       "id": 3,
-      "question": "Who decides on the conveyancer?",
-      "answer": "The purchaser has the right to choose the conveyancing attorney. However, if the purchase is subject to a bond, the bank may have specific requirements or preferred attorneys.",
-      "link": {
-        "text": "Who decides on the conveyancer?",
-        "url": "https://www.pldinc.co.za/the-conveyancer-who-decides.php"
-      }
+      "question": "Do you offer free consultations?",
+      "answer": "Yes! We provide a no-cost advisory service for prospective buyers or sellers. This includes reviewing offers before acceptance and ensuring you are fully protected and informed before committing to any property transaction. We believe transparent communication is key to building trust."
     },
     {
       "id": 4,
       "question": "Who pays what in a property transaction?",
-      "answer": "Generally, the purchaser pays transfer duty, conveyancing fees, deeds office fees, and bond registration costs. The seller typically pays agent commission and certain clearance certificates. We provide detailed cost estimates upfront.",
+      "answer": "Generally, the purchaser pays transfer duty, conveyancing fees, deeds office fees, and bond registration costs. The seller typically pays agent commission and certain clearance certificates. We provide detailed cost estimates upfront so there are no surprises.",
       "link": {
         "text": "Understanding who pays what",
         "url": "https://www.pldinc.co.za/who-pays-what.php"
@@ -45,7 +37,7 @@
     {
       "id": 5,
       "question": "How much will the transfer cost?",
-      "answer": "Transfer costs vary depending on the purchase price and whether a bond is required. Use our calculator to get an estimate of your transfer and bond costs.",
+      "answer": "Transfer costs vary depending on the purchase price and whether a bond is required. Use our recommended calculator to get an estimate of your transfer and bond costs, or contact us directly for a personalized quote.",
       "link": {
         "text": "Bond and transfer cost calculator",
         "url": "https://costcalculator.korbitec.com/f931fe77-3b59-4c76-abc7-79d536d1bea8"
@@ -54,19 +46,39 @@
     {
       "id": 6,
       "question": "What is FICA and why is it required?",
-      "answer": "FICA (Financial Intelligence Centre Act) is South African legislation requiring verification of client identity to prevent money laundering, fraud, and terrorism financing. All legal practitioners must comply with FICA requirements before commencing any transaction.",
+      "answer": "FICA (Financial Intelligence Centre Act) is South African legislation requiring verification of client identity to prevent money laundering, fraud, and terrorism financing. All legal practitioners must comply with FICA requirements before commencing any transaction. We make the FICA process as simple as possible for our clients.",
       "internal": true,
       "linkTo": "/fica"
     },
     {
       "id": 7,
-      "question": "How long does a property transfer take?",
-      "answer": "A typical property transfer takes between 2-3 months from the date of sale, depending on factors such as bond approval times, obtaining necessary clearance certificates, and Deeds Office workload. We keep you informed every step of the way."
+      "question": "Can you handle embassy transfers?",
+      "answer": "Yes, we specialize in embassy transfers conducted in cooperation with DIRCO (Department of International Relations and Cooperation). We also handle Art 35(A) Income Tax Act compliance for non-resident sellers, ensuring all international property transactions are properly managed."
     },
     {
       "id": 8,
+      "question": "What if I've lost my title deed?",
+      "answer": "We handle all aspects of lost title deed applications, including the required newspaper publication. We can also assist with applications for copies of title deeds, interdicts, servitudes and caveats, as well as rectification of errors on existing title deeds."
+    },
+    {
+      "id": 9,
+      "question": "Do you handle estate transfers?",
+      "answer": "Yes, we handle estate transfers with Master of the High Court approval, as well as registration of Child Bonds requiring Master approval. Our attention to detail ensures compliance and smooth registrations at the Deeds Office."
+    },
+    {
+      "id": 10,
+      "question": "What areas do you serve?",
+      "answer": "Cornel Bouwer Inc. serves clients across South Africa from our two offices in Pretoria (Silver Lakes Estate) and Paarl (Western Cape). We've been helping clients with their property transactions for nearly three decades."
+    },
+    {
+      "id": 11,
+      "question": "What makes Cornel Bouwer Inc. different?",
+      "answer": "We're not a high-volume factory - every client receives personalized service and direct access to our experienced team. Our commitment to transparent communication means you receive frequent progress reports at every stage. We believe your property transaction deserves more than just a transaction number."
+    },
+    {
+      "id": 12,
       "question": "What documents do I need to provide?",
-      "answer": "You will need a valid ID, proof of residence (not older than 3 months), marriage certificate (if applicable), and SARS tax number. For bond applications, additional financial documents may be required. We'll guide you through the complete documentation process."
+      "answer": "You will need a valid ID, proof of residence (not older than 3 months), marriage certificate (if applicable), and SARS tax number. For bond applications, additional financial documents may be required. We'll guide you through the complete documentation process with clear, honest communication every step of the way."
     }
   ]
 }

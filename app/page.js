@@ -10,22 +10,22 @@ const services = [
   {
     icon: HomeIcon,
     title: 'Property Transfers',
-    description: 'Expert conveyancing services for seamless residential and commercial property transactions',
+    description: 'Full title and sectional title transfers, including farm transfers and embassy transfers with DIRCO compliance',
   },
   {
     icon: Scale,
-    title: 'Legal Consulting',
-    description: 'Professional legal advice and representation for individuals and businesses',
+    title: 'Bond Services',
+    description: 'Registration of private mortgage bonds, cancellations, and bond substitution services',
   },
   {
     icon: FileText,
-    title: 'Document Preparation',
-    description: 'Comprehensive legal documentation, contracts, and FICA compliance services',
+    title: 'Title Deed Services',
+    description: 'Lost title deed applications, rectification of errors, and removal of title conditions',
   },
   {
     icon: Shield,
-    title: 'Estate Planning',
-    description: 'Wills, testaments, trust administration, and estate liquidation services',
+    title: 'Notarial Work',
+    description: 'Antenuptial contracts, registration of trusts, and notarial agreements and certifications',
   },
 ]
 
@@ -33,25 +33,25 @@ const processSteps = [
   {
     number: '01',
     title: 'Initial Consultation',
-    description: 'We discuss your property transfer needs, provide timeline and cost overview',
+    description: 'We discuss your property transaction needs with personalized attention and provide a comprehensive overview of timelines and costs',
     image: '/transferdeed1.webp',
   },
   {
     number: '02',
     title: 'Documentation & FICA',
-    description: 'Collect necessary documents and ensure full FICA compliance',
+    description: 'Our meticulous approach ensures all documentation is collected and FICA compliance is handled with precision',
     image: '/transfersign.webp',
   },
   {
     number: '03',
     title: 'Registration Process',
-    description: 'Submit to Deeds Office and manage all correspondence with banks',
+    description: 'We navigate the complexities of property law with ease, providing frequent progress reports so you\'re always informed',
     image: '/transfertitle.webp',
   },
   {
     number: '04',
     title: 'Final Transfer',
-    description: 'Complete registration and deliver your title deed',
+    description: 'Complete registration at the Deeds Office and delivery of your title deed with peace of mind',
     image: '/transferdone.webp',
   },
 ]
@@ -77,19 +77,19 @@ const featuredTestimonials = [
 const topFAQs = [
   {
     question: "How long does a property transfer take?",
-    answer: "A typical property transfer takes between 2-3 months from the date of sale, depending on factors such as bond approval times, obtaining necessary clearance certificates, and Deeds Office workload. We keep you informed every step of the way."
+    answer: "A typical property transfer takes between 2-3 months from the date of sale, depending on factors such as bond approval times, obtaining necessary clearance certificates, and Deeds Office workload. We provide frequent progress reports so you're always informed."
   },
   {
-    question: "What is FICA and why is it required?",
-    answer: "FICA (Financial Intelligence Centre Act) is South African legislation requiring verification of client identity to prevent money laundering, fraud, and terrorism financing. All legal practitioners must comply with FICA requirements before commencing any transaction."
+    question: "What areas do you serve?",
+    answer: "We proudly serve clients across Gauteng (North and South), Cape (North, West and East), Limpopo, KwaZulu-Natal, Mpumalanga, and Free State. Our extensive geographic reach enables us to handle property transactions efficiently across multiple jurisdictions."
   },
   {
-    question: "Who decides on the conveyancer?",
-    answer: "The purchaser has the right to choose the conveyancing attorney. However, if the purchase is subject to a bond, the bank may have specific requirements or preferred attorneys."
+    question: "Do you offer free consultations?",
+    answer: "Yes! We offer a no-cost advisory service to prospective buyers or sellers to review offers before acceptance to ensure our clients are protected and informed."
   },
   {
-    question: "How much will the transfer cost?",
-    answer: "Transfer costs vary depending on the purchase price and whether a bond is required. Contact us for a detailed cost estimate tailored to your specific transaction."
+    question: "What types of transfers do you handle?",
+    answer: "We handle full title and sectional title transfers, farm transfers, embassy transfers with DIRCO compliance, estate transfers with Master of the High Court approval, and registration of Child Bonds."
   },
 ]
 
@@ -150,14 +150,14 @@ export default function Home() {
             </motion.div>
 
             <h1 className="font-serif font-bold text-fluid-5xl lg:text-7xl text-cb_black mb-6 leading-tight">
-              Expert Legal Services
-              <span className="block gradient-text-vibrant mt-2">You Can Trust</span>
+              Your Property Transaction
+              <span className="block gradient-text-vibrant mt-2">Deserves More</span>
             </h1>
 
             <p className="text-fluid-lg text-gray-700 mb-12 max-w-2xl mx-auto leading-relaxed">
-              Attorneys & Conveyancers specializing in property transfers and legal services in{' '}
-              <span className="font-semibold text-cb_primary">Paarl</span> and{' '}
-              <span className="font-semibold text-cb_primary">Silver Lakes</span>, South Africa
+              Specialist conveyancing and property law firm serving clients across South Africa for nearly three decades with{' '}
+              <span className="font-semibold text-cb_primary">personalized attention</span> and{' '}
+              <span className="font-semibold text-cb_primary">transparent communication</span>
             </p>
 
             <motion.div
@@ -184,19 +184,19 @@ export default function Home() {
                 <div className="w-10 h-10 bg-teal-gradient rounded-full flex items-center justify-center">
                   <Shield size={18} className="text-white" />
                 </div>
-                <span className="font-semibold text-cb_primary">FICA Compliant</span>
+                <span className="font-semibold text-cb_primary">Since 1995</span>
               </div>
               <div className="flex items-center space-x-3 bg-white/80 backdrop-blur-sm px-5 py-3 rounded-full shadow-colored">
                 <div className="w-10 h-10 bg-teal-gradient rounded-full flex items-center justify-center">
                   <Scale size={18} className="text-white" />
                 </div>
-                <span className="font-semibold text-cb_primary">Licensed Attorneys</span>
+                <span className="font-semibold text-cb_primary">Specialist Conveyancing</span>
               </div>
               <div className="flex items-center space-x-3 bg-white/80 backdrop-blur-sm px-5 py-3 rounded-full shadow-colored">
                 <div className="w-10 h-10 bg-teal-gradient rounded-full flex items-center justify-center">
                   <HomeIcon size={18} className="text-white" />
                 </div>
-                <span className="font-semibold text-cb_primary">500+ Transfers</span>
+                <span className="font-semibold text-cb_primary">Nationwide Service</span>
               </div>
             </motion.div>
           </motion.div>
@@ -431,7 +431,7 @@ export default function Home() {
                   Attorney & Conveyancer
                 </p>
                 <p className="text-gray-600 leading-relaxed">
-                  With over 30 years of experience in property law and conveyancing, Cornel leads our practice with dedication and expertise.
+                  With nearly three decades of experience in property law and conveyancing, Cornel leads our specialist firm with dedication to excellence and personalized attention.
                 </p>
               </div>
             </motion.div>
@@ -459,7 +459,7 @@ export default function Home() {
                   Conveyancing Assistant & Client Liaison
                 </p>
                 <p className="text-gray-600 leading-relaxed">
-                  Maryke provides essential support in our conveyancing process and serves as a dedicated point of contact for our clients.
+                  Maryke ensures transparent communication and provides frequent progress reports, keeping clients informed every step of the way.
                 </p>
               </div>
             </motion.div>

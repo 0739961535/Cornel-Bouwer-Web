@@ -103,7 +103,7 @@ export default function FICA() {
               Need Help with FICA Compliance?
             </h2>
             <p className="text-fluid-lg text-gray-600 mb-8">
-              Our team is here to guide you through the FICA documentation process
+              We make the FICA process as simple as possible. Our team provides clear guidance through every requirement.
             </p>
             <a href="/contact" className="btn-primary">
               Contact Us
