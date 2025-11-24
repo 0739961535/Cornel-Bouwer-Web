@@ -219,7 +219,7 @@ export default function Home() {
               Your Journey With Us
             </h2>
             <p className="text-fluid-lg text-gray-600 max-w-3xl mx-auto">
-              From first contact to holding your title deed, we guide you every step of the way
+              From initial contact to receiving your title deed, we guide you every step of the way
             </p>
           </motion.div>
 
