@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Mail, Phone, MapPin, Clock, MessageCircle } from 'lucide-react'
+import { Mail, Phone, MapPin, Clock, MessageCircle, Instagram, Facebook } from 'lucide-react'
 
 export default function Contact() {
   const whatsappNumber = '27832762007'
@@ -128,6 +128,36 @@ export default function Contact() {
                     <h3 className="font-bold text-lg text-cb_black mb-2">Office Hours</h3>
                     <p className="text-gray-700">Monday - Friday: 8:00 AM - 5:00 PM</p>
                     <p className="text-gray-700">Saturday - Sunday: Closed</p>
+                  </div>
+                </div>
+
+                {/* Social Media */}
+                <div className="flex items-start space-x-4">
+                  <div className="w-12 h-12 bg-cb_accent/10 rounded-xl flex items-center justify-center flex-shrink-0">
+                    <Instagram size={24} className="text-cb_primary" />
+                  </div>
+                  <div>
+                    <h3 className="font-bold text-lg text-cb_black mb-2">Follow Us</h3>
+                    <div className="flex space-x-3">
+                      <a
+                        href="https://www.instagram.com/cornelbouwer_inc"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="w-10 h-10 bg-cb_primary/10 rounded-lg flex items-center justify-center hover:bg-cb_accent transition-colors duration-200 group"
+                        aria-label="Follow us on Instagram"
+                      >
+                        <Instagram size={20} className="text-cb_primary group-hover:text-white" />
+                      </a>
+                      <a
+                        href="https://www.facebook.com/cornelbouwerconveyancing/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="w-10 h-10 bg-cb_primary/10 rounded-lg flex items-center justify-center hover:bg-cb_accent transition-colors duration-200 group"
+                        aria-label="Follow us on Facebook"
+                      >
+                        <Facebook size={20} className="text-cb_primary group-hover:text-white" />
+                      </a>
+                    </div>
                   </div>
                 </div>
               </div>
