@@ -19,7 +19,7 @@ export default function Footer() {
           <div>
             <h3 className="font-serif font-bold text-2xl mb-4">Cornel Bouwer Inc.</h3>
             <p className="text-cb_white/90 leading-relaxed mb-4">
-              Expert conveyancing and legal services in Paarl and Silver Lakes, South Africa.
+              Expert conveyancing and legal services in South Africa.
               Professional, efficient, and trustworthy.
             </p>
             {/* Social Media Links */}
