@@ -27,6 +27,7 @@ const services = [
       'Registration of private mortgage bonds',
       'Cancellation of mortgage bonds',
       'Bond substitution and replacement services',
+      'Liaison with financial institutions',
     ],
   },
   {
@@ -59,6 +60,7 @@ const services = [
       'Antenuptial contracts',
       'Registration of trusts',
       'Notarial agreements and certifications',
+      'Powers of attorney and legal declarations',
     ],
   },
   {
@@ -69,6 +71,7 @@ const services = [
       'No-cost advisory service for prospective buyers or sellers',
       'Review of offers before acceptance',
       'Ensuring clients are protected and informed',
+      'Guidance on property transaction processes',
     ],
   },
 ]
@@ -135,7 +138,7 @@ export default function Services() {
                   whileInView={{ opacity: 1, y: 0 }}
                   viewport={{ once: true }}
                   transition={{ duration: 0.6, delay: index * 0.1 }}
-                  className="card relative group bg-white/80 backdrop-blur-sm"
+                  className="card relative group bg-white/80 backdrop-blur-sm h-full flex flex-col"
                 >
                   {/* Subtle gradient border effect */}
                   <div className="absolute inset-0 rounded-2xl bg-gradient-to-br from-cb_accent/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10" />
@@ -151,7 +154,7 @@ export default function Services() {
                       <p className="text-gray-600">{service.description}</p>
                     </div>
                   </div>
-                  <ul className="space-y-3">
+                  <ul className="space-y-3 flex-grow">
                     {service.features.map((feature, idx) => (
                       <li key={idx} className="flex items-start space-x-3">
                         <Check size={20} className="text-cb_accent flex-shrink-0 mt-0.5" />
