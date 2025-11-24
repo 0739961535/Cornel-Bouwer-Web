@@ -1,0 +1,178 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --cb-primary: #326766;
+    --cb-accent: #99CCCC;
+    --cb-neutral: #CDCDCC;
+    --cb-black: #000000;
+    --cb-white: #FFFFFF;
+  }
+
+  body {
+    @apply text-cb_black antialiased;
+    font-feature-settings: 'rlig' 1, 'calt' 1;
+    position: relative;
+    background: linear-gradient(180deg, #FFFFFF 0%, #F0F9F8 50%, #FFF5E6 100%);
+    background-attachment: fixed;
+  }
+
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Smooth scrolling will be handled by Lenis */
+  html.lenis {
+    height: auto;
+  }
+
+  .lenis.lenis-smooth {
+    scroll-behavior: auto;
+  }
+
+  .lenis.lenis-smooth [data-lenis-prevent] {
+    overscroll-behavior: contain;
+  }
+
+  .lenis.lenis-stopped {
+    overflow: hidden;
+  }
+
+  .lenis.lenis-scrolling iframe {
+    pointer-events: none;
+  }
+}
+
+@layer components {
+  /* Glass morphism effect */
+  .glass {
+    @apply backdrop-blur-lg bg-white/30 border border-white/20;
+  }
+
+  .glass-dark {
+    @apply backdrop-blur-lg bg-cb_black/30 border border-white/10;
+  }
+
+  /* Premium button styles - Gentle interactions */
+  .btn-primary {
+    @apply bg-teal-gradient text-white px-8 py-4 rounded-xl font-semibold transition-all duration-300;
+    @apply hover:shadow-glow hover:-translate-y-0.5;
+    @apply focus-visible:ring-2 focus-visible:ring-cb_accent focus-visible:ring-offset-2;
+    @apply active:translate-y-0;
+  }
+
+  .btn-secondary {
+    @apply border-2 border-cb_primary text-cb_primary px-8 py-4 rounded-xl font-semibold transition-all duration-300;
+    @apply hover:bg-teal-gradient hover:text-white hover:border-transparent hover:shadow-soft hover:-translate-y-0.5;
+    @apply focus-visible:ring-2 focus-visible:ring-cb_accent focus-visible:ring-offset-2;
+    @apply active:translate-y-0;
+  }
+
+  /* Card styles - Gentle lift */
+  .card {
+    @apply bg-white rounded-2xl p-8 shadow-soft transition-all duration-300;
+    @apply hover:shadow-soft-lg hover:-translate-y-1;
+  }
+
+  .card-vibrant {
+    @apply bg-white/80 backdrop-blur-sm rounded-2xl p-8 shadow-soft transition-all duration-300;
+    @apply hover:shadow-colored hover:-translate-y-1;
+    @apply border border-cb_accent/10;
+  }
+
+  .card-gradient {
+    @apply bg-teal-gradient text-white rounded-2xl p-8 shadow-glow transition-all duration-300;
+    @apply hover:shadow-glow-lg hover:-translate-y-2 hover:scale-105;
+  }
+
+  /* Section container */
+  .section-container {
+    @apply max-w-7xl mx-auto px-6 sm:px-10 lg:px-24;
+  }
+
+  /* Gradient text */
+  .gradient-text {
+    @apply bg-gradient-to-r from-cb_primary via-cb-primary-light to-cb_accent bg-clip-text text-transparent;
+  }
+
+  .gradient-text-vibrant {
+    @apply bg-teal-gradient-vibrant bg-clip-text text-transparent;
+  }
+
+  /* Floating decorative elements */
+  .blob {
+    @apply absolute rounded-full mix-blend-multiply filter blur-3xl opacity-70;
+    animation: blob 7s infinite;
+  }
+
+  .blob-slow {
+    @apply absolute rounded-full mix-blend-multiply filter blur-3xl opacity-60;
+    animation: blob 12s infinite;
+  }
+}
+
+@layer utilities {
+  /* Focus visible styles for accessibility */
+  *:focus-visible {
+    @apply outline-none ring-2 ring-cb_accent ring-offset-2 rounded;
+  }
+
+  /* Remove focus for mouse users */
+  *:focus:not(:focus-visible) {
+    @apply outline-none ring-0;
+  }
+
+  /* Reduced motion support */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  /* Skip to main content */
+  .skip-to-main {
+    @apply sr-only;
+    @apply focus:not-sr-only focus:absolute focus:z-50 focus:top-4 focus:left-4;
+    @apply focus:bg-cb_primary focus:text-white focus:px-6 focus:py-3 focus:rounded-lg;
+    @apply focus:shadow-glow;
+  }
+
+  /* Scroll progress bar */
+  .scroll-progress {
+    @apply fixed top-0 left-0 right-0 h-1 bg-cb_accent z-50;
+    @apply origin-left;
+  }
+}
+
+/* Typography overrides */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  @apply font-serif font-bold;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+  @apply leading-relaxed;
+}
+
+/* Selection styling */
+::selection {
+  @apply bg-cb_accent/30 text-cb_black;
+}
+
+::-moz-selection {
+  @apply bg-cb_accent/30 text-cb_black;
+}

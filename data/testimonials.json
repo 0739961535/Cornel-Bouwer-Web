@@ -1,0 +1,100 @@
+{
+  "testimonials": [
+    {
+      "id": 1,
+      "name": "Client",
+      "date": "May 2023",
+      "text": "Oh wow!! Thank you so very much!!! It has been an absolute pleasure doing business with you. Your patience and kindness towards me, has been amazing. Thank you again to your law firm, I am now a proud owner of a beautiful house.",
+      "rating": 5,
+      "featured": true
+    },
+    {
+      "id": 2,
+      "name": "Client",
+      "date": "November 2023",
+      "text": "As daar een ligstraaltjie in die hele proses was dan is dit julle twee – so professioneel, so ondersteunend, so 'n absolute plesier om mee saam te werk. Ons sê baie baie dankie!",
+      "rating": 5,
+      "featured": true
+    },
+    {
+      "id": 3,
+      "name": "Client",
+      "date": "November 2023",
+      "text": "Good morning Maryke, This is great news indeed! What a way to start the week!! Thank you so much for handling the entire process so seamlessly. Your professionalism is outstanding and highly appreciated.",
+      "rating": 5,
+      "featured": true
+    },
+    {
+      "id": 4,
+      "name": "Client",
+      "date": "September 2024",
+      "text": "Ginormous thanks Maryke. I will be sure to use you in the future and recommend you. Your service is simply superb!",
+      "rating": 5,
+      "featured": false
+    },
+    {
+      "id": 5,
+      "name": "Client",
+      "date": "September 2024",
+      "text": "Good morning Maryke, Many, many thanks for the outstanding service. God bless and take care!",
+      "rating": 5,
+      "featured": false
+    },
+    {
+      "id": 6,
+      "name": "Client",
+      "date": "April 2025",
+      "text": "Goeie naand Maryke, Ek wil jou komplimenteer op jou werks etiek. Daar was werklik nie een keer wat ek vir iets moes vra of wat ook al nie. Jy is werklik 'n ster!!!",
+      "rating": 5,
+      "featured": false
+    },
+    {
+      "id": 7,
+      "name": "Client",
+      "date": "April 2025",
+      "text": "Good morning. It was great doing business with you. You delivered on time and updated each stage of the transaction as per your exact mentioned time frame. Thank you so much.",
+      "rating": 5,
+      "featured": false
+    },
+    {
+      "id": 8,
+      "name": "Client",
+      "date": "April 2022",
+      "text": "I'd like to say thank you so much for your good ethic of work, I'm so impressed & overwhelmed with the way you conduct your work, i can't wait to have my title deed, and definitely I'll use your company even when im selling these property.",
+      "rating": 5,
+      "featured": false
+    },
+    {
+      "id": 9,
+      "name": "Client",
+      "date": "March 2023",
+      "text": "Ek wil sommer net sê dat ek dink jy is een van die beste, mees volledige oordragprokureurs waarmee ek nog te doen gehad het! Knap gedaan. Ek sal jou regtig weer aanbeveel en gebruik indien moontlik.",
+      "rating": 5,
+      "featured": true
+    },
+    {
+      "id": 10,
+      "name": "Client",
+      "date": "July 2023",
+      "text": "We greatly appreciate your professionalism and how you have managed this whole transaction.",
+      "rating": 5,
+      "featured": false
+    },
+    {
+      "id": 11,
+      "name": "Client",
+      "date": "May 2022",
+      "text": "Maryke and Cornel you are the best conveyancing team in this country. Your turnround times are spectacular. I am very impressed.",
+      "rating": 5,
+      "featured": true
+    },
+    {
+      "id": 12,
+      "name": "Client",
+      "date": "April 2024",
+      "text": "Baie dankie vir die laat weet. Dit was werklik baie aangenaam om met jou besigheid te kon doen. Jou diens was \"outstanding\".",
+      "rating": 5,
+      "featured": false
+    }
+  ]
+}

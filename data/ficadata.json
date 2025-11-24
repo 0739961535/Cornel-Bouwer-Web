@@ -1,0 +1,39 @@
+{
+  "title": "FICA - Financial Intelligence Centre Act",
+  "subtitle": "Understanding Your Compliance Requirements",
+  "sections": [
+    {
+      "heading": "What is FICA?",
+      "content": "FICA is an abbreviation for the Financial Intelligence Centre Act 38 of 2001 (as amended). The Act came into operation on 1 July 2003 with the purpose to prevent and combat financial crimes such as money laundering, fraud, the funding of terrorism and related activities, tax evasion and identity theft."
+    },
+    {
+      "heading": "Who Does FICA Apply To?",
+      "content": "The Act applies to all Accountable and Reporting Institutions as defined in schedule 1 of the Act. Amongst those listed are legal practitioners, property practitioners, trustees and executors, motor dealers, investment management companies, bankers and financial services providers."
+    },
+    {
+      "heading": "Required Documents",
+      "content": "For most transactions, the documents required include:",
+      "list": [
+        "A valid South African identity document",
+        "Proof of residence (not older than three months)",
+        "Client's marriage certificate/antenuptial contract/divorce order (if applicable)",
+        "SARS income tax number",
+        "Company registration documents, shareholder's information (for entities)",
+        "Trust registration information, trustees' information (for trusts)"
+      ]
+    },
+    {
+      "heading": "Know Your Client (KYC)",
+      "content": "FICA's amendment in October 2017 has required accountable institutions to adopt risk-based control measures with the objective to detect and investigate finances that is used in unlawful activities. These control measures include \"Know Your Client\" (KYC) or \"Customer Due Diligence\" (CDD) which requires us to establish and verify your identity before commencing a business relationship."
+    },
+    {
+      "heading": "Record Keeping",
+      "content": "The information and documentation collected by accountable institutions in compliance with FICA must be kept as Customer Due Diligence records for a period of five years after the business relationship has been terminated."
+    },
+    {
+      "heading": "Our Commitment",
+      "content": "Cornel Bouwer Incorporated is an accountable institution under schedule 1 of the FICA. As such, the firm is obligated and committed to adherence and compliance with FICA.",
+      "highlight": true
+    }
+  ]
+}

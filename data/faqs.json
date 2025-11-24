@@ -1,0 +1,72 @@
+{
+  "faqs": [
+    {
+      "id": 1,
+      "question": "What does conveyancing law in South Africa entail?",
+      "answer": "Conveyancing is the legal process of transferring property ownership from one person to another. In South Africa, only a qualified conveyancing attorney can register a property transfer at the Deeds Office.",
+      "link": {
+        "text": "Learn more about conveyancing",
+        "url": "https://www.pmattorneys.co.za/conveyancing/"
+      }
+    },
+    {
+      "id": 2,
+      "question": "How does the property transfer process work?",
+      "answer": "The property transfer process typically takes 2-3 months and involves several steps: initial consultation, FICA compliance, documentation preparation, bond registration (if applicable), submission to the Deeds Office, and final registration.",
+      "links": [
+        {
+          "text": "Property transfer process explained",
+          "url": "https://www.pmattorneys.co.za/the-property-transfer-process-in-south-africa-explained/"
+        },
+        {
+          "text": "How property transfer works in SA",
+          "url": "https://www.adams.africa/south-africa/how-does-property-transfer-process-work-sa/"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "question": "Who decides on the conveyancer?",
+      "answer": "The purchaser has the right to choose the conveyancing attorney. However, if the purchase is subject to a bond, the bank may have specific requirements or preferred attorneys.",
+      "link": {
+        "text": "Who decides on the conveyancer?",
+        "url": "https://www.pldinc.co.za/the-conveyancer-who-decides.php"
+      }
+    },
+    {
+      "id": 4,
+      "question": "Who pays what in a property transaction?",
+      "answer": "Generally, the purchaser pays transfer duty, conveyancing fees, deeds office fees, and bond registration costs. The seller typically pays agent commission and certain clearance certificates. We provide detailed cost estimates upfront.",
+      "link": {
+        "text": "Understanding who pays what",
+        "url": "https://www.pldinc.co.za/who-pays-what.php"
+      }
+    },
+    {
+      "id": 5,
+      "question": "How much will the transfer cost?",
+      "answer": "Transfer costs vary depending on the purchase price and whether a bond is required. Use our calculator to get an estimate of your transfer and bond costs.",
+      "link": {
+        "text": "Bond and transfer cost calculator",
+        "url": "https://costcalculator.korbitec.com/f931fe77-3b59-4c76-abc7-79d536d1bea8"
+      }
+    },
+    {
+      "id": 6,
+      "question": "What is FICA and why is it required?",
+      "answer": "FICA (Financial Intelligence Centre Act) is South African legislation requiring verification of client identity to prevent money laundering, fraud, and terrorism financing. All legal practitioners must comply with FICA requirements before commencing any transaction.",
+      "internal": true,
+      "linkTo": "/fica"
+    },
+    {
+      "id": 7,
+      "question": "How long does a property transfer take?",
+      "answer": "A typical property transfer takes between 2-3 months from the date of sale, depending on factors such as bond approval times, obtaining necessary clearance certificates, and Deeds Office workload. We keep you informed every step of the way."
+    },
+    {
+      "id": 8,
+      "question": "What documents do I need to provide?",
+      "answer": "You will need a valid ID, proof of residence (not older than 3 months), marriage certificate (if applicable), and SARS tax number. For bond applications, additional financial documents may be required. We'll guide you through the complete documentation process."
+    }
+  ]
+}

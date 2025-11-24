@@ -1,0 +1,27 @@
+
+> cornel-bouwer-web@1.0.0 dev
+> next dev
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+ ⚠ Port 3001 is in use, trying 3002 instead.
+  ▲ Next.js 14.2.33
+  - Local:        http://localhost:3002
+
+ ✓ Starting...
+ ✓ Ready in 1468ms
+ ○ Compiling / ...
+ ✓ Compiled / in 3.1s (1185 modules)
+ GET / 200 in 3324ms
+ ✓ Compiled in 164ms (596 modules)
+ GET / 200 in 64ms
+ GET / 200 in 41ms
+ ✓ Compiled /about in 387ms (1168 modules)
+ GET /about 200 in 479ms
+ ✓ Compiled /services in 204ms (1174 modules)
+ GET /services 200 in 247ms
+ ✓ Compiled /process in 167ms (1180 modules)
+ GET /process 200 in 197ms
+ ✓ Compiled /testimonials in 204ms (1186 modules)
+ GET /testimonials 200 in 235ms
+ ✓ Compiled /faq in 285ms (1193 modules)
+ GET /faq 200 in 323ms

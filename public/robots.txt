@@ -1,0 +1,14 @@
+# robots.txt for Cornel Bouwer Inc.
+
+User-agent: *
+Allow: /
+
+# Disallow admin or private directories (if any exist in future)
+# Disallow: /admin
+# Disallow: /private
+
+# Sitemap location
+Sitemap: https://cornelboowerinc.com/sitemap.xml
+
+# Crawl delay (optional, helps prevent server overload)
+Crawl-delay: 1
