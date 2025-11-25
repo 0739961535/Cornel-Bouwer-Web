@@ -310,17 +310,15 @@ export default function Contact() {
               transition={{ duration: 0.8, delay: 0.2 }}
               className="flex flex-col lg:flex-row-reverse items-stretch gap-8 lg:gap-12"
             >
-              {/* Office Photo Placeholder */}
+              {/* Office Photo */}
               <div className="flex-1">
-                <div className="relative h-full min-h-[400px] rounded-2xl overflow-hidden shadow-soft-lg bg-gradient-to-br from-cb_primary/10 to-cb_accent/10 flex items-center justify-center group">
-                  <div className="text-center px-8">
-                    <div className="w-20 h-20 bg-cb_primary/20 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform duration-300">
-                      <MapPin size={40} className="text-cb_primary" />
-                    </div>
-                    <p className="text-cb_primary font-bold text-xl mb-2">Silver Lakes Office</p>
-                    <p className="text-gray-600">Photo coming soon</p>
-                  </div>
-                  <div className="absolute inset-0 bg-gradient-to-t from-cb_primary/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
+                <div className="relative h-full min-h-[400px] rounded-2xl overflow-hidden shadow-soft-lg group">
+                  <img
+                    src="/7-locke-plaque.jpg"
+                    alt="Silver Lakes Office - 7 Locke Street"
+                    className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                  <div className="absolute inset-0 bg-gradient-to-t from-cb_primary/20 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500" />
                 </div>
               </div>
 
